@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Address Form</title>
+    <link rel="stylesheet" href="Test1.css">
+    <script src="Test1.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Address Form</h1>
+        <form id="addressForm" onsubmit="return validateForm()">
+            <fieldset>
+                <legend>Shipping Address</legend>
+                <label for="firstName">First Name:</label>
+                <input type="text" id="firstName" placeholder="Enter your first name" required>
+                
+                <label for="lastName">Last Name:</label>
+                <input type="text" id="lastName" placeholder="Enter your last name" required>
+                
+                <label for="street">Street Address:</label>
+                <input type="text" id="street" placeholder="Enter your street address" required>
+                
+                <label for="city">City:</label>
+                <input type="text" id="city" placeholder="Enter your city" required>
+                
+                <label for="state">Province:</label>
+                <select id="state" required>
+                    <option value="" selected disabled>Select your province</option>
+                    <option value="AB">Alberta</option>
+                    <option value="BC">British Columbia</option>
+                    <option value="MB">Manitoba</option>
+                    <option value="NB">New Brunswick</option>
+                    <option value="NL">Newfoundland and Labrador</option>
+                    <option value="NS">Nova Scotia</option>
+                    <option value="ON">Ontario</option>
+                    <option value="PE">Prince Edward Island</option>
+                    <option value="QC">Quebec</option>
+                    <option value="SK">Saskatchewan</option>
+                    <option value="YT">Yukon</option>
+                    <option value="NT">Northwest Territories</option>
+                    <option value="NU">Nunavut</option>
+                </select>
+                
+                <label for="zip">Postal Code:</label>
+                <input type="text" id="zip" placeholder="Enter your postal code" required pattern="[A-Za-z]\d[A-Za-z] ?\d[A-Za-z]\d">
+                
+                <label for="phone">Phone:</label>
+                <input type="tel" id="phone" placeholder="Enter your phone number" required>
+            </fieldset>
+
+            <fieldset>
+                <legend>Billing Address</legend>
+                <label for="sameAddress">
+                    <input type="checkbox" id="sameAddress" onclick="copyAddress()"> Billing address is the same as shipping address
+                </label>
+                <br><br>
+                <label for="billingFirstName">First Name:</label>
+                <input type="text" id="billingFirstName" placeholder="Enter your first name" required>
+                
+                <label for="billingLastName">Last Name:</label>
+                <input type="text" id="billingLastName" placeholder="Enter your last name" required>
+                
+                <label for="billingStreet">Street Address:</label>
+                <input type="text" id="billingStreet" placeholder="Enter your street address" required>
+                
+                <label for="billingCity">City:</label>
+                <input type="text" id="billingCity" placeholder="Enter your city" required>
+                
+                <label for="billingState">Province:</label>
+                <select id="billingState" required>
+                    <option value="" selected disabled>Select your province</option>
+                    <option value="AB">Alberta</option>
+                    <option value="BC">British Columbia</option>
+                    <option value="MB">Manitoba</option>
+                    <option value="NB">New Brunswick</option>
+                    <option value="NL">Newfoundland and Labrador</option>
+                    <option value="NS">Nova Scotia</option>
+                    <option value="ON">Ontario</option>
+                    <option value="PE">Prince Edward Island</option>
+                    <option value="QC">Quebec</option>
+                    <option value="SK">Saskatchewan</option>
+                    <option value="YT">Yukon</option>
+                    <option value="NT">Northwest Territories</option>
+                    <option value="NU">Nunavut</option>
+                </select>
+                
+                <label for="billingZip">Postal Code:</label>
+                <input type="text" id="billingZip" placeholder="Enter your postal code" required pattern="[A-Za-z]\d[A-Za-z] ?\d[A-Za-z]\d">
+            </fieldset>
+
+            <!-- Submit Button -->
+            <input type="submit" value="Submit" id="submitButton">
+        </form>
+    </div>
+
+    <footer style="text-align: center; margin-top: 40px; font-size: 0.9em; color: #777;">
+        &copy; Shukura 2025. All rights reserved.
+    </footer>
+</body>
+</html>                                                                                               
